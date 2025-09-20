@@ -1,0 +1,29 @@
+# Django
+*.pyc
+__pycache__/
+db.sqlite3
+media/
+.env
+
+# Arquivos de backup/removidos
+theme_backup/
+*.log
+npm-debug.log*
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Arquivos temporários
+theme_old/
+theme_DELETE_ME/
+
+# Virtual Environment
+venv/
+env/
